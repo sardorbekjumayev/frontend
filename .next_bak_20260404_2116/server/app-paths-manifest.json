@@ -1,0 +1,8 @@
+{
+  "/dashboard/practice-tests/page": "app/dashboard/practice-tests/page.js",
+  "/dashboard/feedback/page": "app/dashboard/feedback/page.js",
+  "/dashboard/mock-exams/[id]/start/page": "app/dashboard/mock-exams/[id]/start/page.js",
+  "/dashboard/mock-exams/[id]/review/[attemptId]/page": "app/dashboard/mock-exams/[id]/review/[attemptId]/page.js",
+  "/dashboard/math/page": "app/dashboard/math/page.js",
+  "/dashboard/page": "app/dashboard/page.js"
+}
